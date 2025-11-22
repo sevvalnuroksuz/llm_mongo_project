@@ -1,0 +1,29 @@
+# Python build/artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env / tools
+.venv/
+env/
+.venv*/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+.tox/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local config & secrets
+.env
+.env.*
+!.env.example
+
